@@ -7,9 +7,9 @@ int main(){
 	original = n;
 	
 	while( n != 0) {
-		remainder = n % 10;
-		reversed = reversed * 10 + remainder;
-		n = n / 10;
+		remainder = n % 10; // last ko digit nikalney
+		reversed = reversed * 10 + remainder; // given number ko reversed number banauxa
+		n = n / 10; // last ko digit remove garney
 	}
 	if(original==reversed){
 		printf("%d is palindrome number",original);
